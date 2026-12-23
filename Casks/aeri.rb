@@ -7,7 +7,7 @@ cask "aeri" do
 
   url "https://github.com/grapedjuice/ytm-rs/releases/download/v#{version}/aeri-setup-#{version}-macos-#{arch}.dmg"
   name "Aeri"
-  desc "Fast, native YouTube Music desktop app"
+  desc "Fast, native YouTube Music desktop app."
   homepage "https://aerimusic.app/"
 
   livecheck do
