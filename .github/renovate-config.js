@@ -7,6 +7,7 @@ module.exports = {
   enabledManagers: ["custom.regex"],
   automerge: true,
   platformAutomerge: true,
+  labels: ["pr-pull"],
   allowedCommands: [
     "^node \\.github/scripts/update-aeri-cask\\.mjs [0-9]+(?:\\.[0-9]+)*$",
   ],
