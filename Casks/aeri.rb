@@ -19,4 +19,10 @@ cask "aeri" do
   depends_on :macos
 
   app "ytm-rs.app"
+
+  postflight_steps do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/ytm-rs.app"],
+                   sudo: false
+  end
 end

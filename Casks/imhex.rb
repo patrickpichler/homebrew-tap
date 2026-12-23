@@ -20,15 +20,15 @@ cask "imhex" do
 
   app "ImHex.app"
 
+  postflight_steps do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/ImHex.app"],
+                   sudo: false
+  end
+
   zap trash: [
     "~/Library/Application Support/imhex",
     "~/Library/Preferences/net.WerWolv.ImHex.plist",
     "~/Library/Saved Application State/net.WerWolv.ImHex.savedState",
   ]
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/ImHex.app"],
-                   sudo: false
-  end
 end
