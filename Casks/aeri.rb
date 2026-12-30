@@ -1,9 +1,9 @@
 cask "aeri" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.5.0"
-  sha256 arm:   "ac4b9f366f5e7123ff9b8ebe49289b5cf3dc69c969d440acc702e5889522bd5c",
-         intel: "67b50d2cb84a1c4724649c40d4fed12b77bfdd306ed26f141cb4c802479baaed"
+  version "0.5.2"
+  sha256 arm:   "424fc2e160cabca167e5b6f95d5d2536c56c69966ab360326e90a538679faea9",
+         intel: "f7b7d589334aa64bc813efb08c5de44934372b55a81a0ec0a1b5de07d69b6f1e"
 
   url "https://github.com/grapedjuice/ytm-rs/releases/download/v#{version}/aeri-setup-#{version}-macos-#{arch}.dmg"
   name "Aeri"
